@@ -1,5 +1,13 @@
 # 🟠 Confiture d'abricot
 
+
+Asma bourahla ( céréale L3 groupe 2 )
+rihab Geussouri ( céréale L3 grp 2 )
+rihana dahmoun ( céréale L3 grp 2 )
+Meftouh Karima( contrôle de qualité )
+
+
+
 ## 🏭 Préparation d'une confiture d'abricot dans une entreprise
 
 ### 1️⃣ Réception des abricots
